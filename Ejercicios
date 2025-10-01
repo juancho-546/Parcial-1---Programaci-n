@@ -1,0 +1,63 @@
+def sumar_positivos_pares():
+    suma = 0
+    for i in range(5):
+        numero = int(input(f"Ingrese el número #{i+1}: "))
+        if numero > 0 and numero % 2 == 0:
+            suma += numero
+    print("La suma de los números positivos y pares es:", suma)
+
+def clasificar_edad():
+    print("Ingresa tu edad")
+    edad = int(input())
+    if edad <= 12:
+        print("Niño")
+    elif edad >= 13 and edad <= 17:
+        print("Adolescente")
+    elif edad >= 18 and edad <= 59:
+        print("Adulto")
+    else:
+        print("Adulto mayor")
+
+def contar_vocales():
+    palabra = input("Escriba una palabra (sin espacios): ")
+
+    numerode_a = 0
+    numerode_e = 0
+    numerode_i = 0
+    numerode_o = 0
+    numerode_u = 0
+
+    for letra in palabra:
+        if letra == 'a' or letra == 'A':
+            numerode_a += 1
+        elif letra == 'e' or letra == 'E':
+            numerode_e += 1
+        elif letra == 'i' or letra == 'I':
+            numerode_i += 1
+        elif letra == 'o' or letra == 'O':
+            numerode_o += 1
+        elif letra == 'u' or letra == 'U':
+            numerode_u += 1
+
+    print("a:", numerode_a)
+    print("e:", numerode_e)
+    print("i:", numerode_i)
+    print("o:", numerode_o)
+    print("u:", numerode_u)
+
+    total = numerode_a + numerode_e + numerode_i + numerode_o + numerode_u
+    print("Total de vocales:", total)
+
+
+def main():
+    print("Suma de pares positivos")
+    sumar_positivos_pares()
+
+    print("Clasificador de edad")
+    clasificar_edad()
+
+    print("Contador de vocales")
+    contar_vocales()
+
+
+main()
